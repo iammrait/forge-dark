@@ -7,3 +7,4 @@ node_modules/**
 scripts/**
 CONTRIBUTING.md
 generate_icon.py
+docs/**

@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.1] – Screenshots
+
+- README screenshots (TypeScript, Markdown, HTML) via `docs/screenshots/`
+
 ## [1.0.0] – Initial release
 
 - Full workbench + TextMate tokenColors + semanticTokenColors

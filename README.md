@@ -8,6 +8,18 @@ A clean, GitHub-inspired soft dark theme for VS Code, Cursor, and Antigravity â€
 
 <!-- Design: Soft dark forge floor â€” deep blue-gray steel, coral heat accents, cool string light like monitor glow on a night ship. Familiar like github.com after dark, without neon noise. -->
 
+## Screenshots
+
+Demo captures use the Forge Dark palette (raw GitHub URLs so they show on Open VSX).
+
+| TypeScript | Markdown |
+|------------|----------|
+| ![TypeScript](https://raw.githubusercontent.com/iammrait/forge-dark/main/docs/screenshots/typescript.png) | ![Markdown](https://raw.githubusercontent.com/iammrait/forge-dark/main/docs/screenshots/markdown.png) |
+
+![HTML](https://raw.githubusercontent.com/iammrait/forge-dark/main/docs/screenshots/html.png)
+
+Replace these with real editor captures anytime (same filenames under `docs/screenshots/`).
+
 ## Palette
 
 | Role | Hex | Inspiration |
