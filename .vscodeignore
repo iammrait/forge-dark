@@ -1,0 +1,9 @@
+.git/**
+.github/**
+node_modules/**
+*.vsix
+.DS_Store
+*.log
+scripts/**
+CONTRIBUTING.md
+generate_icon.py

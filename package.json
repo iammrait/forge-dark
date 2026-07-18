@@ -1,0 +1,48 @@
+{
+  "name": "forge-dark",
+  "displayName": "Forge Dark",
+  "description": "A clean, GitHub-inspired soft dark theme for VS Code — professional blue-gray chrome, coral keywords, and PR-ready readability. Free on Open VSX.",
+  "version": "1.0.0",
+  "publisher": "iammrait",
+  "author": {
+    "name": "iammrait",
+    "url": "https://x.com/iammrait"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Themes"],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0d1117",
+    "theme": "dark"
+  },
+  "keywords": [
+    "forge dark",
+    "github dark",
+    "dark theme",
+    "vscode theme",
+    "open vsx",
+    "professional",
+    "mrait",
+    "iammrait"
+  ],
+  "homepage": "https://mrait.ca/forge-dark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iammrait/forge-dark"
+  },
+  "bugs": {
+    "url": "https://github.com/iammrait/forge-dark/issues"
+  },
+  "license": "MIT",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Forge Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/forge-dark-color-theme.json"
+      }
+    ]
+  }
+}
